@@ -1,0 +1,315 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+    /* YOUR BACKGROUND IMAGE */
+    background-image:
+        linear-gradient(
+            rgba(15, 0, 30, 0.45),
+            rgba(15, 0, 30, 0.60)
+        ),
+        url("im.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: white;
+    text-align: center;
+
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* First Page */
+
+.container {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px 20px;
+}
+
+h1 {
+    font-size: clamp(30px, 6vw, 55px);
+    color: #ffd1e8;
+
+    text-shadow:
+        0 0 10px #ff69b4,
+        0 0 25px #ff1493;
+
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+/* Gift */
+
+.gift {
+    font-size: 120px;
+    cursor: pointer;
+
+    animation: bounce 1.5s infinite;
+
+    transition: 0.3s;
+}
+
+.gift:hover {
+    transform: scale(1.2);
+}
+
+@keyframes bounce {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-25px);
+    }
+
+}
+
+.click {
+    margin-top: 25px;
+    font-size: 16px;
+    color: #ffd6e7;
+}
+
+/* Surprise Page */
+
+.surprise {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 35px 20px;
+
+    animation: fadeIn 2s ease;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.birthday-title {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+
+    from {
+        text-shadow: 0 0 10px pink;
+    }
+
+    to {
+        text-shadow:
+            0 0 25px hotpink,
+            0 0 40px white;
+    }
+
+}
+
+/* Cake */
+
+.cake {
+    font-size: 90px;
+    margin: 20px;
+
+    animation: bounce 2s infinite;
+}
+
+/* Birthday Message */
+
+.message {
+    max-width: 650px;
+    width: 100%;
+
+    font-size: 17px;
+    line-height: 1.9;
+
+    padding: 30px;
+    margin: 20px;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    border-radius: 25px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 0 30px rgba(255, 105, 180, 0.3);
+}
+
+/* Buttons */
+
+button {
+    background: linear-gradient(
+        45deg,
+        #ff1493,
+        #ff69b4
+    );
+
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    padding: 15px 28px;
+
+    font-size: 16px;
+
+    margin: 12px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+
+    box-shadow: 0 0 20px pink;
+}
+
+/* Memories */
+
+.memories {
+    min-height: 100vh;
+
+    padding: 70px 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin: 40px 0;
+}
+
+.gallery img {
+    width: 220px;
+    height: 220px;
+
+    object-fit: cover;
+
+    border: 4px solid white;
+    border-radius: 20px;
+
+    box-shadow: 0 0 20px pink;
+
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.1) rotate(-3deg);
+}
+
+.final-message {
+    font-size: 24px;
+    color: pink;
+
+    margin-top: 35px;
+}
+
+/* Confetti */
+
+.confetti {
+    position: fixed;
+
+    top: -30px;
+
+    font-size: 25px;
+
+    pointer-events: none;
+
+    z-index: 999;
+
+    animation: fall 5s linear forwards;
+}
+
+@keyframes fall {
+
+    to {
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+
+        opacity: 0;
+    }
+
+}
+
+/* Fade Animation */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .subtitle {
+        font-size: 15px;
+    }
+
+    .gift {
+        font-size: 90px;
+    }
+
+    .message {
+        font-size: 15px;
+        padding: 20px;
+    }
+
+    .gallery img {
+        width: 140px;
+        height: 140px;
+    }
+
+}

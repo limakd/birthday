@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="overlay"></div>
+
+    <!-- First Page -->
+    <section class="container" id="home">
+
+        <h1>Hey, You! ❤️</h1>
+
+        <p class="subtitle">
+            Someone has a special surprise for you...
+        </p>
+
+        <div class="gift" onclick="openGift()">
+            🎁
+        </div>
+
+        <p class="click">
+            ✨ Click the gift to open your surprise ✨
+        </p>
+
+    </section>
+
+
+    <!-- Birthday Surprise -->
+    <section class="surprise hidden" id="surprise">
+
+        <h1 class="birthday-title">
+            🎉 HAPPY BIRTHDAY! 🎂
+        </h1>
+
+        <h2 id="name">
+            My Special Person ❤️
+        </h2>
+
+        <div class="cake">
+            🎂
+        </div>
+
+        <div class="message">
+
+            Today is your special day! ❤️
+
+            <br><br>
+
+            I wish you endless happiness,
+            unlimited smiles and beautiful memories.
+
+            <br><br>
+
+            May all your dreams come true.
+            May your life always be filled
+            with love, laughter and success.
+
+            <br><br>
+
+            You are truly special.
+            Never stop smiling and shining!
+
+            <br><br>
+
+            Happy Birthday Once Again! 💖
+
+        </div>
+
+        <button onclick="showMemories()">
+            📸 Our Beautiful Memories
+        </button>
+
+        <button onclick="toggleMusic()" id="musicBtn">
+            🎵 Play Music
+        </button>
+
+    </section>
+
+
+    <!-- Memories Section -->
+    <section class="memories hidden" id="memories">
+
+        <h1>Our Beautiful Memories 💕</h1>
+
+        <p>Some moments are unforgettable...</p>
+
+        <div class="gallery">
+
+            <img src="https://placehold.co/300x300?text=Memory+1"
+                 alt="Memory 1">
+
+            <img src="https://placehold.co/300x300?text=Memory+2"
+                 alt="Memory 2">
+
+            <img src="https://placehold.co/300x300?text=Memory+3"
+                 alt="Memory 3">
+
+        </div>
+
+        <h2>
+            Every memory with you is precious! ❤️
+        </h2>
+
+        <p class="final-message">
+            Once again, Happy Birthday! 🎂💗
+        </p>
+
+    </section>
+
+
+    <!-- Background Music -->
+    <audio id="music" loop>
+        <source src="birthday-song.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
